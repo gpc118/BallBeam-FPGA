@@ -1,0 +1,18 @@
+# Vivado build output
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.jou
+*.log
+*.str
+*.backup.*
+.Xil/
+vivado_pid*
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
