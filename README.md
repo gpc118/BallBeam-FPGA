@@ -22,7 +22,7 @@ flowchart LR
 |---|
 | Carlos Gonzalez |
 | Jalen Lyles |
-| Malaqui Love |
+| Malachi Love |
 | Ezekiel Oyebode |
 | Alejandro Lopez |
 
@@ -48,6 +48,32 @@ flowchart LR
 5. [Development log](docs/development-log.md): how the code evolved and what we debugged along the way
 6. [Testing and results](docs/testing.md): verification done, hardware test plan and measured results
 
+## Getting the code
+
+Clone the repository with Git (Linux, macOS, or Git Bash on Windows):
+
+```bash
+# 1. Go to the folder where you want the project
+cd ~/projects            # any folder you like
+
+# 2. Clone the repository
+git clone https://github.com/gpc118/BallBeam-FPGA.git
+
+# 3. Enter the project folder
+cd BallBeam-FPGA
+
+# 4. Later, pull the team's latest changes
+git pull
+```
+
+To send your own changes back (collaborators only):
+
+```bash
+git add -A
+git commit -m "Describe your change"
+git push
+```
+
 ## Quick start
 
 1. Create a Vivado project for part **xc7a100tcsg324-1** (Nexys A7-100T).
@@ -67,8 +93,3 @@ flowchart LR
 | Servo pulse range | 1.2–1.8 ms, centered at 1.5 ms |
 | Usable beam travel | 0–22 in |
 
-## Status
-
-- [x] Final code parses and elaborates cleanly (pyslang, Yosys `check -assert`)
-- [ ] Vivado timing summary (WNS ≥ 0 at 100 MHz): _TODO_
-- [ ] Hardware test results: _TODO_, see [testing.md](docs/testing.md)
