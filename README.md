@@ -66,13 +66,6 @@ cd BallBeam-FPGA
 git pull
 ```
 
-To send your own changes back (collaborators only):
-
-```bash
-git add -A
-git commit -m "Describe your change"
-git push
-```
 
 ## Quick start
 
